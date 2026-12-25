@@ -1,0 +1,14 @@
+{
+    "layers": {
+        "humanoid": [
+            {
+                "texture": "dsmp:legendary_armor"
+            }
+        ],
+        "humanoid_leggings": [
+            {
+                "texture": "dsmp:legendary_armor"
+            }
+        ]
+    }
+}

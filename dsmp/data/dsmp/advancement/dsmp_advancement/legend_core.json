@@ -1,0 +1,30 @@
+{
+    "parent": "dsmp:dsmp_advancement/getting_started",
+    "display": {
+        "icon": {
+            "id": "minecraft:command_block"
+        },
+        "title": "Birth of a legend.",
+        "description": "Obtain your first Legend Core.",
+        "frame":"goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "full_beacon": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "command_block",
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "id":"legend_core"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

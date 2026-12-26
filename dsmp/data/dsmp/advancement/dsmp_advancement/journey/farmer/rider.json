@@ -1,0 +1,225 @@
+{
+    "parent":"dsmp:dsmp_advancement/journey/farmer/friend",
+    "display":{
+        "icon": {
+            "id": "saddle"
+        },
+        "title": "Who's Next? Your Mom?",
+        "frame": "goal",
+        "announce_to_chat": true,
+        "show_toast": true,
+        "hidden": false,
+        "description": [
+            "Ride every ridable creature.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+        ]
+    },
+  "criteria": {
+    "horse": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:horse"
+            }
+          }
+        }
+      }
+    },
+    "donkey": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:donkey"
+            }
+          }
+        }
+      }
+    },
+    "mule": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:mule"
+            }
+          }
+        }
+      }
+    },
+    "skeleton_horse": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:skeleton_horse"
+            }
+          }
+        }
+      }
+    },
+    "zombie_horse": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:zombie_horse"
+            }
+          }
+        }
+      }
+    },
+    "llama": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:llama"
+            }
+          }
+        }
+      }
+    },
+    "trader_llama": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:trader_llama"
+            }
+          }
+        }
+      }
+    },
+    "pig": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:pig"
+            }
+          }
+        }
+      }
+    },
+    "strider": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:strider"
+            }
+          }
+        }
+      }
+    },
+    "camel": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:camel"
+            }
+          }
+        }
+      }
+    },
+    "camel_husk": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:camel_husk"
+            }
+          }
+        }
+      }
+    },
+    "nautilus": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:nautilus"
+            }
+          }
+        }
+      }
+    },
+    "zombie_nautilus": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:zombie_nautilus"
+            }
+          }
+        }
+      }
+    },
+    "happy_ghast": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:happy_ghast"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dsmp:give/legendary_key"
+  }
+}

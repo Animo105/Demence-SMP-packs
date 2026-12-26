@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "consumed": {
+            "trigger": "minecraft:using_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "minecraft:custom_data": "{id:\"blaze_reap\"}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "dsmp:blaze_reap/ability"
+    }
+}

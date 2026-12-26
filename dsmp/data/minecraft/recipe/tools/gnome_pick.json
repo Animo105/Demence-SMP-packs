@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "FGF",
+    " / ",
+    " / "
+  ],
+  "key": {
+    "F": "minecraft:iron_ingot",
+    "G": "minecraft:copper_ingot",
+    "/": "minecraft:oak_log"
+  },
+  "result": {
+    "id": "minecraft:iron_pickaxe",
+    "components": {
+      "minecraft:item_name": "Gnome's Pickaxe",
+      "item_model":"dsmp:gnome_pick",
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 2,
+        "minecraft:unbreaking": 1,
+        "minecraft:sharpness": 3
+      }
+    },
+    "count": 1
+  },
+  "show_notification": false
+}

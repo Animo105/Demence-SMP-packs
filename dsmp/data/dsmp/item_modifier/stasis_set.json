@@ -1,0 +1,27 @@
+{
+    "type": "minecraft:set_components",
+    "components": {
+        "minecraft:item_name": {
+            "text": "Stasis Staff (unset)",
+            "color": "gold",
+            "italic": false
+        },
+        "minecraft:custom_data": {
+            "id": "stasis_staff_setter"
+        },
+        "item_model" : "dsmp:stasis_staff",
+        "minecraft:lore": [
+            {
+                "text": "Hold right click to set the stasis return point.",
+                "color": "gray",
+                "italic": true
+            }
+        ],
+        "consumable": {
+            "consume_seconds": 0.5,
+            "animation": "bow",
+            "has_consume_particles": false,
+            "sound": "block.portal.ambient"
+        }
+    }
+}

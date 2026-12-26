@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " n ",
+    " n ",
+    " O "
+  ],
+  "key": {
+    "O": [
+      "minecraft:command_block"
+    ],
+    "n": [
+      "minecraft:netherite_ingot"
+    ]
+  },
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "components": {
+    "minecraft:item_name": [
+        {"text":"V","color":"#FFAA00","italic":false,"bold":true},
+        {"text":"o","color":"#FFBB11","italic":false,"bold":true},
+        {"text":"i","color":"#FFCC22","italic":false,"bold":true},
+        {"text":"d","color":"#FFDD33","italic":false,"bold":true},
+        {"text":" ","color":"#FFDD33","italic":false,"bold":true},
+        {"text":"R","color":"#FFFF55","italic":false,"bold":true},
+        {"text":"e","color":"#FFEE44","italic":false,"bold":true},
+        {"text":"a","color":"#FFDD33","italic":false,"bold":true},
+        {"text":"v","color":"#FFCC22","italic":false,"bold":true},
+        {"text":"e","color":"#FFBB11","italic":false,"bold":true},
+        {"text":"r","color":"#FFAA00","italic":false,"bold":true}
+    ],
+    "minecraft:lore":[
+        {"text":"Legendary Sword","color":"gold","italic":true},
+        {"text":"","color":"white","italic":false},
+        {"text": "RIGHT CLICK - Blink forward 10 blocks.","color": "aqua","italic": false},
+        {"text": "5 seconde cooldown.","color": "gray","italic": true},
+        {"text":"", "color":"blue", "italic": false},
+        {"text":"10 Attack Damage", "color":"blue", "italic": false},
+        {"text":"1.5 Attack Speed", "color":"blue", "italic": false}
+        
+    ],
+    "item_model" : "dsmp:void_reaver",
+    "custom_data": {
+        "id":"void_reaver"
+    },
+    "minecraft:attribute_modifiers": [
+        {
+            "type": "attack_damage",
+            "id": "void_reaver_attack_damage",
+            "operation": "add_value",
+            "amount":9,
+            "slot": "mainhand"
+        },
+        {
+          "type": "attack_speed",
+          "amount": -2.5,
+          "operation": "add_value",
+          "id": "void_reaver_attack_speed",
+          "slot": "mainhand"
+
+        }
+    ],
+    "consumable" : {
+      "consume_seconds": 999,
+      "animation": "bow",
+      "has_consume_particles": false
+    },
+    "tooltip_display": {
+      "hidden_components": [
+        "attribute_modifiers"
+      ]
+    }
+  },
+    "count": 1
+  }
+}

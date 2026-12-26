@@ -1,0 +1,138 @@
+{
+    "parent":"dsmp:dsmp_advancement/journey/start",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_boots"
+        },
+        "title": "Path to a Real Explorer",
+        "description": [
+            "Explore the unknown and leave a legacy of discovery."
+        ],
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "find_ocean_monument": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:monument"
+                }
+                }
+            }
+            }
+        },
+        "find_jungle_temple": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:jungle_pyramid"
+                }
+                }
+            }
+            }
+        },
+        "find_ancient_city": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:ancient_city"
+                }
+                }
+            }
+            }
+        },
+        "find_stronghold": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:stronghold"
+                }
+                }
+            }
+            }
+        },
+        "find_woodland_mansion": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:mansion"
+                }
+                }
+            }
+            }
+        },
+        "reach_deepest_point": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+            "location": {
+                "position": {
+                    "y": {
+                        "max": -63
+                    }
+                }
+            }
+            }
+          
+        }
+      }
+    },
+    "reach_highest_point": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+            "location": {
+                "position": {
+                    "y": {
+                        "min": 358
+                    }
+                }
+            }
+            }
+          
+        }
+      }
+    }
+        },
+    "requirements": [
+        [
+            "find_ocean_monument",
+            "find_jungle_temple",
+            "find_ancient_city",
+            "find_stronghold",
+            "find_woodland_mansion",
+            "reach_deepest_point",
+            "reach_highest_point"
+        ]
+    ],
+    "rewards": {
+        "function": "dsmp:grant_journey_advancement_page"
+    }
+}

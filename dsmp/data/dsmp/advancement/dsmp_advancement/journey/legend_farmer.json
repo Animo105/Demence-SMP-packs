@@ -1,0 +1,45 @@
+{
+    "parent" : "dsmp:dsmp_advancement/journey/farmer/crops",
+  "display": {
+    "icon": {
+      "id": "minecraft:command_block"
+    },
+    "title": "Farmer of Legends",
+    "description": [
+        "Master both the land and its harvest.",
+        {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary core",
+            "color": "white"
+            }
+    ],
+    "frame": "challenge",
+    "hidden": false
+  },
+  "criteria": {
+    "requirements_met": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific/player": {
+                "advancements": {
+                    "dsmp:dsmp_advancement/journey/farmer/crops": true,
+                    "dsmp:dsmp_advancement/journey/farmer/rider": true,
+                    "dsmp:dsmp_advancement/journey/farmer/feed_all": true
+                }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dsmp:give/legend_core"
+  }
+}

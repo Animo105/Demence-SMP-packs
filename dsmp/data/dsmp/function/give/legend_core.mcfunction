@@ -1,0 +1,1 @@
+give @p minecraft:command_block[minecraft:item_name={"text":"Legend Core","color":"gold","italic":false},minecraft:custom_data={id:"legend_core"},minecraft:lore=[{"text":"The essence of all legendary items.","color":"gray","italic":true}]]

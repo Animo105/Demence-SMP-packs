@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " ab",
+    " ca",
+    "c  "
+  ],
+  "key": {
+    "a": [
+      "minecraft:ender_pearl"
+    ],
+    "b": [
+      "minecraft:command_block"
+    ],
+    "c": [
+      "minecraft:blaze_rod"
+    ]
+  },
+  "result": {
+    "id": "minecraft:heart_of_the_sea",
+    "components": {
+        "minecraft:item_name": {
+            "text": "Stasis Staff (unset)",
+            "color": "gold",
+            "italic": false
+        },
+        "minecraft:custom_data": {
+            "id": "stasis_staff_setter"
+        },
+        "item_model" : "dsmp:stasis_staff",
+        "minecraft:lore": [
+            {
+                "text": "Hold right click to set the stasis return point.",
+                "color": "gray",
+                "italic": true
+            }
+        ],
+        "consumable": {
+            "consume_seconds": 0.5,
+            "animation": "bow",
+            "has_consume_particles": false,
+            "sound": "block.portal.ambient"
+        }
+    },
+    "count": 1
+  }
+}

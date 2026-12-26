@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "dO ",
+    "dn ",
+    " n "
+  ],
+  "key": {
+    "O": [
+      "minecraft:command_block"
+    ],
+    "n": [
+      "minecraft:netherite_ingot"
+    ],
+    "d": [
+      "diamond_block"
+    ]
+  },
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "components": {
+        "item_name": [
+            {"text":"N","color":"#FFAA00","italic":false,"bold":true},
+            {"text":"a","color":"#FFB50B","italic":false,"bold":true},
+            {"text":"t","color":"#FFBF15","italic":false,"bold":true},
+            {"text":"u","color":"#FFCA20","italic":false,"bold":true},
+            {"text":"r","color":"#FFD52B","italic":false,"bold":true},
+            {"text":"e","color":"#FFDF35","italic":false,"bold":true},
+            {"text":"'","color":"#FFEA40","italic":false,"bold":true},
+            {"text":"s","color":"#FFF44A","italic":false,"bold":true},
+            {"text":" ","color":"#FFFF55","italic":false,"bold":true},
+            {"text":"B","color":"#FFF44A","italic":false,"bold":true},
+            {"text":"l","color":"#FFEA40","italic":false,"bold":true},
+            {"text":"e","color":"#FFDF35","italic":false,"bold":true},
+            {"text":"s","color":"#FFD52B","italic":false,"bold":true},
+            {"text":"s","color":"#FFCA20","italic":false,"bold":true},
+            {"text":"i","color":"#FFBF15","italic":false,"bold":true},
+            {"text":"n","color":"#FFB50B","italic":false,"bold":true},
+            {"text":"g","color":"#FFAA00","italic":false,"bold":true}
+        ],
+        "lore": [
+            {"text": "Legendary Axe", "color": "gold", "italic": false},
+            {"text":"","color":"white","italic":false},
+            {"text": "PASSIVE - Leaves always drop a sapling, apple or stick.", "color": "aqua", "italic": false},
+            {"text":"","color":"white","italic":false},
+            {"text": "PASSIVE - Triple log drops.", "color": "aqua", "italic": false},
+            {"text":"", "color":"blue", "italic": false},
+            {"text":"+20 Mining Efficiency", "color":"blue", "italic": false},
+            {"text":"11 Attack Damage", "color":"blue", "italic": false},
+            {"text":"1 Attack Speed", "color":"blue", "italic": false}
+        ],
+        "custom_data": {
+            "id": "natures_blessing"
+        },
+        "item_model": "dsmp:natures_blessing",
+        "unbreakable": {},
+        "attribute_modifiers": [
+            {
+                "type": "mining_efficiency",
+                "amount": 20,
+                "operation": "add_value",
+                "id": "natures_blessing_mining_efficiency",
+                "slot": "mainhand"
+            },
+            {
+                "type": "attack_damage",
+                "amount": 10,
+                "id": "natures_blessing_attack_damage",
+                "operation": "add_value",
+                "slot": "mainhand"
+            }
+        ],
+        "tooltip_display": {
+      "hidden_components": [
+        "attribute_modifiers"
+      ]
+    }
+    },
+    "count": 1
+  }
+}

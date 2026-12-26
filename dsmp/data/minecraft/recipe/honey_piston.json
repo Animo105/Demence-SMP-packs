@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:honey_bottle",
+    "minecraft:piston"
+  ],
+  "result": {
+    "id": "minecraft:sticky_piston",
+    "count": 1
+  }
+}

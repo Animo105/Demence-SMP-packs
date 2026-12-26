@@ -1,0 +1,1 @@
+give @s minecraft:trial_key[minecraft:item_name={"text":"Rare Key","color":"blue","italic":false},minecraft:custom_data={id:"common_key",PublicBukkitValues:{"excellentcrates:key.id":"rare_key"}},minecraft:lore=[{"text":"A strange key used to open a crate.","color":"gray","italic":true}]]

@@ -1,0 +1,42 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/warrior/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:warden_spawn_egg"
+        },
+        "hidden": false,
+        "title": "Warning: Warden-Free City",
+        "description": [
+            "Kill the Warden.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 rare Key",
+            "color": "white"
+            }
+        ],
+
+        "show_toast": true,
+        "announce_to_chat": true,
+        "frame":"goal"
+    },
+    "criteria": {
+        "kill_warden": {
+  "trigger": "minecraft:player_killed_entity",
+  "conditions": {
+    "entity": {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:entity_type": "minecraft:warden"
+      }
+    }
+  }
+}
+    },
+    "rewards":{
+        "function": "dsmp:give/rare_key"
+    }
+}

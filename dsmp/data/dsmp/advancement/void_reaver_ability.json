@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "consumed": {
+            "trigger": "minecraft:using_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "minecraft:custom_data": "{id:\"void_reaver\"}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "dsmp:void_reaver/ability"
+    }
+}

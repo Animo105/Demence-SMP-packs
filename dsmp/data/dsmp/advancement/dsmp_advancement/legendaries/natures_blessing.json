@@ -1,0 +1,32 @@
+{
+    "parent": "dsmp:dsmp_advancement/legend_core",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_pickaxe",
+            "components": {
+                "item_model": "dsmp:natures_blessing"
+            }
+        },
+        "title": "Don't Tell the Lorax...",
+        "description": "Obtain Nature's Blessing.",
+        "frame":"challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "legend_crafted": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "id":"natures_blessing"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

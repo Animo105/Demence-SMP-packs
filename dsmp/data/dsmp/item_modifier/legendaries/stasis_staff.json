@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:set_components",
+    "components": {
+        "minecraft:item_name": {
+            "text": "Stasis Staff",
+            "color": "gold",
+            "italic": false,
+            "bold": true
+        },
+        "minecraft:custom_data": {
+            "id": "stasis_staff"
+        },
+        "item_model" : "dsmp:stasis_staff",
+        "minecraft:lore": [
+            {
+                "text": "Right click to teleport at the defined location. Unbounds after use.",
+                "color": "white",
+                "italic": false
+            },
+            {
+                "text": "Location is tied to the player.",
+                "color": "gray",
+                "italic": true
+            }
+        ],
+        "consumable": {
+            "consume_seconds": 0.5,
+            "animation": "bow",
+            "has_consume_particles": false,
+            "sound": "block.portal.ambient"
+        },
+        "use_cooldown": {
+            "seconds": 5,
+            "cooldown_group": "dsmp:stasis_staff"
+        }
+    }
+}

@@ -1,0 +1,182 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/farmer/root",
+    "display":{
+        "icon": {
+            "id": "torchflower"
+        },
+        "title": "A World in Bloom",
+        "description": [
+          "Collect every type of flower.",
+          {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+        ],
+        "frame": "goal"
+    },
+  "criteria": {
+    "allium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:allium"]}]
+      }
+    },
+    "azure_bluet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:azure_bluet"]}]
+      }
+    },
+    "blue_orchid": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:blue_orchid"]}]
+      }
+    },
+    "cornflower": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:cornflower"]}]
+      }
+    },
+    "dandelion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:dandelion"]}]
+      }
+    },
+    "closed_eyeblossom": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:closed_eyeblossom"]}]
+      }
+    },
+    "open_eyeblossom": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:open_eyeblossom"]}]
+      }
+    },
+    "golden_dandelion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:golden_dandelion"]}]
+      }
+    },
+    "lily_of_the_valley": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:lily_of_the_valley"]}]
+      }
+    },
+    "oxeye_daisy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:oxeye_daisy"]}]
+      }
+    },
+    "poppy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:poppy"]}]
+      }
+    },
+    "torchflower": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:torchflower"]}]
+      }
+    },
+    "orange_tulip": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:orange_tulip"]}]
+      }
+    },
+    "pink_tulip": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:pink_tulip"]}]
+      }
+    },
+    "red_tulip": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:red_tulip"]}]
+      }
+    },
+    "white_tulip": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:white_tulip"]}]
+      }
+    },
+    "wither_rose": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:wither_rose"]}]
+      }
+    },
+    "lilac": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:lilac"]}]
+      }
+    },
+    "peony": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:peony"]}]
+      }
+    },
+    "pitcher_plant": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:pitcher_plant"]}]
+      }
+    },
+    "rose_bush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:rose_bush"]}]
+      }
+    },
+    "sunflower": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:sunflower"]}]
+      }
+    },
+    "cactus_flower": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:cactus_flower"]}]
+      }
+    },
+    "wildflowers": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:wildflowers"]}]
+      }
+    },
+    "pink_petals": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:pink_petals"]}]
+      }
+    },
+    "spore_blossom": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:spore_blossom"]}]
+      }
+    }
+  },
+  "rewards": {
+    "function": "dsmp:give/legendary_key"
+  }
+}

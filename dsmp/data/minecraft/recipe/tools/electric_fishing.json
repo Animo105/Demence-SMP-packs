@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "ingredients": [
+    [
+      "minecraft:raw_copper"
+    ]
+  ],
+  "category": "equipment",
+  "pattern": [
+    "  /",
+    " /R",
+    "/ S"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "/": "minecraft:lightning_rod",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "components": {
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:item_name": "Electric Fishing Rod",
+      "item_model": "dsmp:electric_fishing_rod",
+      "minecraft:custom_data": {
+        "id": "electric_fishing"
+      },
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:unbreaking": 1
+      }
+    },
+    "count": 1
+  },
+  "show_notification": false
+}

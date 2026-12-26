@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:porkchop",
+    "minecraft:smoker",
+    "minecraft:pumpkin_pie"
+  ],
+  "result": {
+    "id": "minecraft:cooked_porkchop",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "Raclette",
+      "item_model":"dsmp:raclette",
+      "minecraft:food": {
+        "nutrition": 12,
+        "saturation": 60,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "eat",
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 20,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              },
+              {
+                "id": "minecraft:weakness",
+                "amplifier": 1,
+                "duration": 60,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:smoker"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_name": "Booster Shot",
+    "minecraft:custom_data": {
+      "id": "booster_shot"
+    },
+    "minecraft:lore": [
+      {
+        "text": "Don't do drugs kids. It's bad for you.",
+        "color": "gray",
+        "italic": true
+      },
+      {
+        "text": "4 Damage",
+        "color": "blue",
+        "italic": false
+      },
+      {
+        "text": "Strength II (00:20)",
+        "color": "blue",
+        "italic": false
+      }
+    ],
+    "minecraft:consumable": {
+      "consume_seconds": 0.0,
+      "animation": "drink",
+      "sound": "minecraft:entity.generic.drink",
+      "has_consume_particles": false
+    }
+  }
+}

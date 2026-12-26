@@ -1,0 +1,118 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "nOn",
+    "i i",
+    "d d"
+  ],
+  "key": {
+    "O": [
+      "minecraft:command_block"
+    ],
+    "n": [
+      "minecraft:netherite_ingot"
+    ],
+    "d": [
+      "diamond_block"
+    ],
+    "i": [
+      "minecraft:diamond"
+    ]
+  },
+  "result": {
+    "id": "minecraft:netherite_leggings",
+    "components": {
+        "minecraft:item_name": [
+            {"text":"L","color":"#FFAA00","bold":true},
+            {"text":"i","color":"#FFB50B","bold":true},
+            {"text":"g","color":"#FFBF15","bold":true},
+            {"text":"h","color":"#FFCA20","bold":true},
+            {"text":"t","color":"#FFD52B","bold":true},
+            {"text":"n","color":"#FFDF35","bold":true},
+            {"text":"i","color":"#FFEA40","bold":true},
+            {"text":"n","color":"#FFF44A","bold":true},
+            {"text":"g","color":"#FFFF55","bold":true},
+            {"text":" ","color":"#FFF44A","bold":true},
+            {"text":"G","color":"#FFEA40","bold":true},
+            {"text":"r","color":"#FFDF35","bold":true},
+            {"text":"e","color":"#FFD52B","bold":true},
+            {"text":"a","color":"#FFCA20","bold":true},
+            {"text":"v","color":"#FFBF15","bold":true},
+            {"text":"e","color":"#FFB50B","bold":true},
+            {"text":"s","color":"#FFAA00","bold":true}
+        ],
+        "minecraft:lore":[
+            {"text":"Legendary Leggings","color":"gold","italic":true},
+            {"text":"","color":"white","italic":false},
+            {"text":"You can only equip one legendary armor piece.","color":"red","italic":true},
+            {"text":"", "color":"blue", "italic": false},
+            {"text":"+0.2 Attack Speed", "color":"blue", "italic": false},
+            {"text":"+0.5 Attack Damage", "color":"blue", "italic": false},
+            {"text":"+20% Speed", "color":"blue", "italic": false},
+            {"text":"+7 Armor", "color":"blue", "italic": false},
+            {"text":"+4 Armor Toughness", "color":"blue", "italic": false},
+            {"text":"+1.5 Knockback Resistance", "color":"blue", "italic": false}
+        ],
+        "equippable": {
+            "slot": "legs",
+            "asset_id": "dsmp:legendary_armor"
+        },
+        "item_model" : "dsmp:lightning_greaves",
+        "custom_data": {
+            "id":"lightning_greaves",
+            "legendary_armor" : true
+        },
+        "attribute_modifiers": [
+            {
+                "type": "minecraft:attack_speed",
+                "id": "lightning_greaves_attack_speed",
+                "amount": 0.5,
+                "operation": "add_value",
+                "slot": "legs"
+            },
+            {
+                "type": "minecraft:attack_damage",
+                "id": "lightning_greaves_attack_damage",
+                "amount": 0.2,
+                "operation": "add_value",
+                "slot": "legs"
+            },
+            {
+                "type": "minecraft:movement_speed",
+                "id": "lightning_greaves_movement_speed",
+                "amount": 0.2,
+                "operation": "add_multiplied_base",
+                "slot": "legs"
+            },
+            {
+                "type": "minecraft:armor",
+                "id": "lightning_greaves_armor",
+                "amount": 7,
+                "operation": "add_value",
+                "slot": "legs"
+            },
+            {
+                "type": "minecraft:armor_toughness",
+                "id": "lightning_greaves_armor_toughness",
+                "amount": 4,
+                "operation": "add_value",
+                "slot": "legs"
+            },
+            {
+                "type": "minecraft:knockback_resistance",
+                "id": "lightning_greaves_knockback_resistance",
+                "amount": 0.15,
+                "operation": "add_value",
+                "slot": "legs"
+            }
+        ],
+        "tooltip_display": {
+      "hidden_components": [
+        "attribute_modifiers"
+      ]
+    }
+    },
+    "count": 1
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "i i",
+    "nOn",
+    "ddd"
+  ],
+  "key": {
+    "O": [
+      "minecraft:command_block"
+    ],
+    "n": [
+      "minecraft:netherite_ingot"
+    ],
+    "d": [
+      "diamond_block"
+    ],
+    "i": [
+      "minecraft:diamond"
+    ]
+  },
+  "result": {
+    "id": "minecraft:netherite_chestplate",
+    "components": {
+        "minecraft:item_name": [
+            {"text":"E","color":"#FFAA00","bold":true},
+            {"text":"X","color":"#FFC218","bold":true},
+            {"text":"O","color":"#FFDB31","bold":true},
+            {"text":"-","color":"#FFF349","bold":true},
+            {"text":"A","color":"#FFF349","bold":true},
+            {"text":"r","color":"#FFDB31","bold":true},
+            {"text":"m","color":"#FFC218","bold":true},
+            {"text":"s","color":"#FFAA00","bold":true}],
+        "minecraft:lore": [
+            {"text":"Legendary Chestplate","color":"gold","italic":true},
+            {"text":"","color":"white","italic":false},
+            {"text":"You can only equip one legendary armor piece.","color":"red","italic":true},
+            {"text":"", "color":"blue", "italic": false},
+            {"text":"+2 Block Reach", "color":"blue", "italic": false},
+            {"text":"+9 Armor", "color":"blue", "italic": false},
+            {"text":"+4 Armor Toughness", "color":"blue", "italic": false},
+            {"text":"+1.5 Knockback Resistance", "color":"blue", "italic": false}
+        ],
+        "custom_data": {
+            "id":"exo_arms",
+            "legendary_armor":true
+        },
+        "equippable": {
+            "slot": "chest",
+            "asset_id": "dsmp:legendary_armor"
+        },
+        "item_model": "dsmp:exo_arms",
+        "attribute_modifiers": [
+            {
+                "type": "minecraft:block_interaction_range",
+                "operation": "add_value",
+                "amount": 3,
+                "slot": "chest",
+                "id": "exo_arms_reach_distance"
+            },
+            {
+                "type": "minecraft:entity_interaction_range",
+                "operation": "add_value",
+                "amount": 2,
+                "slot": "chest",
+                "id": "exo_arms_reach_distance"
+            },
+            {
+                "type": "minecraft:armor",
+                "operation": "add_value",
+                "amount": 9,
+                "slot": "chest",
+                "id": "exo_arms_armor"
+            },
+            {
+                "type": "minecraft:armor_toughness",
+                "operation": "add_value",
+                "amount": 4,
+                "slot": "chest",
+                "id": "exo_arms_armor_toughness"
+            },
+            {
+                "type": "minecraft:knockback_resistance",
+                "id": "exo_arms_knockback_resistance",
+                "amount": 0.15,
+                "operation": "add_value",
+                "slot": "chest"
+            }
+        ],
+        "tooltip_display": {
+      "hidden_components": [
+        "attribute_modifiers"
+      ]
+    }
+    },
+    "count": 1
+  }
+}

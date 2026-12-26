@@ -1,0 +1,20 @@
+{
+    "display": {
+        "icon": {
+            "id": "command_block"
+        },
+        "title": "The Making of a legend",
+        "background": "block/diamond_block",
+        "description": [
+            "Your personnal journey to become a legend!"
+        ],
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+    
+}

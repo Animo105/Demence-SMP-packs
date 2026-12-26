@@ -1,0 +1,1 @@
+tellraw @s {"text": "WARNING: Entering the End will REALLY be the end. You know the rule, you've been warned.", color:"red", bold:true, italic:false}

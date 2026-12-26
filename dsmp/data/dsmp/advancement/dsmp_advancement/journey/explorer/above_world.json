@@ -1,0 +1,48 @@
+{
+    "parent":"dsmp:dsmp_advancement/journey/explorer/root",
+    "display":{
+        "icon": {
+            "id": "end_stone"
+        },
+        "title": "Where's the Ender?",
+        "frame": "task",
+        "announce_to_chat": true,
+        "show_toast": true,
+        "hidden": false,
+        "description": [
+            "Reach Y 360",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 rare Key",
+            "color": "white"
+            }
+        ]
+    },
+    "criteria": {
+    "reach_deepest_point": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+            "location": {
+                "position": {
+                    "y": {
+                        "min": 358
+                    }
+                }
+            }
+            }
+          
+        }
+      }
+    }
+  },
+  "rewards":{
+        "function": "dsmp:give/rare_key"
+    }
+}

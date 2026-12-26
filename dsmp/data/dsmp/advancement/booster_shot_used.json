@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "consumed": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "minecraft:custom_data": "{id:\"booster_shot\"}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "dsmp:booster_shot_used"
+    }
+}

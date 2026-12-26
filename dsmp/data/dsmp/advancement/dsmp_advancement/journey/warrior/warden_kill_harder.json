@@ -1,0 +1,51 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/warrior/warden_kill",
+    "display": {
+        "icon": {
+            "id": "minecraft:warden_spawn_egg"
+        },
+        "hidden": false,
+        "title": "Without Breaking a Sweat",
+        "description": [
+            "Kill the Warden with a wooden sword.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+        ],
+
+        "show_toast": true,
+        "announce_to_chat": true,
+        "frame": "goal"
+    },
+    "criteria": {
+    "kill_warden": {
+        "trigger": "minecraft:player_killed_entity",
+        "conditions": {
+        "entity": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+            "minecraft:entity_type": "minecraft:warden"
+            }
+        },
+        "killing_blow": {
+            "source_entity": {
+            "equipment": {
+                "mainhand": {
+                "items": "minecraft:wooden_sword"
+                }
+            }
+            }
+        }
+        }
+    }
+    },
+    "rewards":{
+        "function": "dsmp:give/legendary_key"
+    }
+}

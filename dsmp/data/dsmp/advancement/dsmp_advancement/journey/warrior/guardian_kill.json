@@ -1,0 +1,41 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/warrior/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:elder_guardian_spawn_egg"
+        },
+        "title": "Shark in  Fish Tank",
+        "description": [
+            "Kill the Elder Guardian.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Rare Key",
+            "color": "white"
+            }
+        ],
+        "hidden": false,
+        "show_toast": true,
+        "announce_to_chat": true,
+        "frame":"goal"
+    },
+    "criteria": {
+        "kill_warden": {
+  "trigger": "minecraft:player_killed_entity",
+  "conditions": {
+    "entity": {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:entity_type": "minecraft:elder_guardian"
+      }
+    }
+  }
+}
+    },
+    "rewards":{
+        "function": "dsmp:give/rare_key"
+    }
+}

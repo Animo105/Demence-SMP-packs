@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#F#"
+  ],
+  "key": {
+    "#": "minecraft:sugar",
+    "F": "minecraft:firework_rocket"
+  },
+  "result": {
+    "id": "minecraft:chorus_fruit",
+    "count": 1,
+    "components": {
+      "item_model":"dsmp:rocket",
+      "minecraft:item_name": "Rocket",
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 1,
+        "can_always_eat": true
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 0.9,
+        "animation": "eat",
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:teleport_randomly",
+            "diameter": 10
+          },
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:speed",
+                "amplifier": 1,
+                "duration": 600,
+                "ambient": false,
+                "show_particles": true,
+                "show_icon": true
+              }
+            ],
+            "probability": 1
+          }
+        ]
+      }
+    }
+  }
+}

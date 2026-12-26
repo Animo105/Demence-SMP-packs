@@ -1,0 +1,65 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/warrior/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:dragon_head"
+        },
+        "title": "That Dragon Won't Show His Nose",
+        "description": [
+            "Kill all three bosses.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+        ],
+
+        "show_toast": true,
+        "announce_to_chat": true,
+        "frame":"goal"
+    },
+    "criteria": {
+        "kill_warden": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:warden"
+                    }
+                }
+            }
+        },
+        "kill_wither": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:wither"
+                    }
+                }
+            }
+        },
+        "kill_guardian": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:elder_guardian"
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function": "dsmp:give/legendary_key"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "parent": "dsmp:dsmp_advancement/legend_core",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_pickaxe",
+            "components": {
+                "item_model": "dsmp:crown_of_vitality"
+            }
+        },
+        "title": "Health is Wealth!",
+        "description": "Obtain Crown of Vitality.",
+        "frame":"challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "legend_crafted": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "id":"crown_of_vitality"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

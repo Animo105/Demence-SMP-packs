@@ -1,0 +1,32 @@
+{
+    "parent": "dsmp:dsmp_advancement/legend_core",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_pickaxe",
+            "components": {
+                "item_model": "dsmp:void_reaver"
+            }
+        },
+        "title": "The Night's Edge at Home:",
+        "description": "Obtain Void Reaver.",
+        "frame":"challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "legend_crafted": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "id":"void_reaver"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

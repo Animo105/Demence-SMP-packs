@@ -1,0 +1,406 @@
+{
+    "parent" : "dsmp:dsmp_advancement/journey/farmer/friend",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_carrot"
+    },
+    "title": "A Friend to All",
+    "description": [
+        "Feed every creature that will accept your offerings.",
+        {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+    ],
+    "frame": "challenge",
+    "hidden": false
+  },
+  "criteria": {
+    "armadillo": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:armadillo"}
+        },
+        "item": {"items": "#minecraft:armadillo_food"}
+      }
+    },
+    "axolotl": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:axolotl"}
+        },
+        "item": {"items": "#minecraft:axolotl_food"}
+      }
+    },
+    "bee": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:bee"}
+        },
+        "item": {"items": "#minecraft:bee_food"}
+      }
+    },
+    "camel": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:camel"}
+        },
+        "item": {"items": "#minecraft:camel_food"}
+      }
+    },
+    "camel_husk": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:camel_husk"}
+        },
+        "item": {"items": "#minecraft:camel_husk_food"}
+      }
+    },
+    "cat": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:cat"}
+        },
+        "item": {"items": "#minecraft:cat_food"}
+      }
+    },
+    "chicken": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:chicken"}
+        },
+        "item": {"items": "#minecraft:chicken_food"}
+      }
+    },
+    "cow": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:cow"}
+        },
+        "item": {"items": "#minecraft:cow_food"}
+      }
+    },
+    "dolphin": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:dolphin"}
+        },
+        "item": {"items": "#minecraft:fishes"}
+      }
+    },
+    "donkey": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:donkey"}
+        },
+        "item": {"items": "#minecraft:horse_food"}
+      }
+    },
+    "fox": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:fox"}
+        },
+        "item": {"items": "#minecraft:fox_food"}
+      }
+    },
+    "frog": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:frog"}
+        },
+        "item": {"items": "#minecraft:frog_food"}
+      }
+    },
+    "goat": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:goat"}
+        },
+        "item": {"items": "#minecraft:goat_food"}
+      }
+    },
+    "happy_ghast": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:happy_ghast",
+            "flags": {"is_baby": true}
+          }
+        },
+        "item": {"items": "#minecraft:happy_ghast_food"}
+      }
+    },
+    "hoglin": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:hoglin"}
+        },
+        "item": {"items": "#minecraft:hoglin_food"}
+      }
+    },
+    "horse": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:horse"}
+        },
+        "item": {"items": "#minecraft:horse_food"}
+      }
+    },
+    "llama": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:llama"}
+        },
+        "item": {"items": "#minecraft:llama_food"}
+      }
+    },
+    "mooshroom": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:mooshroom"}
+        },
+        "item": {"items": "#minecraft:cow_food"}
+      }
+    },
+    "mule": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:mule"}
+        },
+        "item": {"items": "#minecraft:horse_food"}
+      }
+    },
+    "nautilus": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:nautilus"}
+        },
+        "item": {
+          "items": "#nautilus_taming_items"
+        }
+      }
+    },
+    "ocelot": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:ocelot"}
+        },
+        "item": {"items": "#minecraft:ocelot_food"}
+      }
+    },
+    "panda": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:panda"}
+        },
+        "item": {"items": "#minecraft:panda_food"}
+      }
+    },
+    "parrot": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:parrot"}
+        },
+        "item": {"items": "#minecraft:parrot_food"}
+      }
+    },
+    "pig": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:pig"}
+        },
+        "item": {"items": "#minecraft:pig_food"}
+      }
+    },
+    "piglin": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:piglin"}
+        },
+        "item": {"items": "#minecraft:piglin_food"}
+      }
+    },
+    "rabbit": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:rabbit"}
+        },
+        "item": {"items": "#minecraft:rabbit_food"}
+      }
+    },
+    "sheep": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:sheep"}
+        },
+        "item": {"items": "#minecraft:sheep_food"}
+      }
+    },
+    "sniffer": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:sniffer"}
+        },
+        "item": {"items": "#minecraft:sniffer_food"}
+      }
+    },
+    "strider": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:strider"}
+        },
+        "item": {"items": "#minecraft:strider_food"}
+      }
+    },
+    "sulfur_cube": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:sulfur_cube"}
+        },
+        "item": {"items": "#minecraft:sulfur_cube_food"}
+      }
+    },
+    "trader_llama": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:trader_llama"}
+        },
+        "item": {"items": "#minecraft:llama_food"}
+      }
+    },
+    "turtle": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:turtle"}
+        },
+        "item": {"items": "#minecraft:turtle_food"}
+      }
+    },
+    "wolf": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:wolf"}
+        },
+        "item": {"items": "#minecraft:wolf_food"}
+      }
+    },
+    "zombie_horse": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "minecraft:zombie_horse"}
+        },
+        "item": {"items": "#minecraft:zombie_horse_food"}
+      }
+    }
+  },
+  "rewards": {
+    "function": "dsmp:give/legendary_key"
+  }
+}

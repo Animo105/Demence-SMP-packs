@@ -1,0 +1,30 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "trial_key",
+          "modifier": "dsmp:common_key",
+          "weight": 15,
+          "quality": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:trial_key",
+          "modifier": "dsmp:rare_key",
+          "weight": 1,
+          "quality": 2
+        },
+        {
+            "type": "minecraft:item",
+            "name": "minecraft:trial_key",
+            "modifier": "dsmp:legendary_key",
+            "weight": 1,
+            "quality": 2
+        }
+      ]
+    }
+  ]
+}

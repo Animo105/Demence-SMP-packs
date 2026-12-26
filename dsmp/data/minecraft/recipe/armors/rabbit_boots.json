@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "O O",
+    "X X"
+  ],
+  "key": {
+    "O": [
+      "minecraft:rabbit_hide"
+    ],
+    "X": [
+      "minecraft:leather"
+    ]
+  },
+  "result": {
+    "id": "minecraft:leather_boots",
+    "components": {
+      "minecraft:item_name": "Rabbit Boots",
+      "minecraft:custom_data": {
+        "id": "rabbit_boots"
+      },
+      "item_model": "dsmp:rabbit_boots",
+      "minecraft:damage": 0,
+      "minecraft:max_damage": 80,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:movement_speed",
+          "id": "minecraft:rabbit_boots_speed",
+          "amount": 0.5,
+          "operation": "add_multiplied_base",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor",
+          "id": "rabbit_boots_armor",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    },
+    "count": 1
+  }
+}

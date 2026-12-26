@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#",
+    "Q",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:feather",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "minecraft:phantom_membrane",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "ingredients": [
+    [
+      "minecraft:raw_copper"
+    ]
+  ],
+  "category": "equipment",
+  "pattern": [
+    "IR",
+    " /",
+    " /"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "/": "minecraft:lightning_rod"
+  },
+  "result": {
+    "id": "minecraft:iron_hoe",
+    "components": {
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:item_name": "Electric Hoe",
+      "item_model": "dsmp:electric_hoe",
+      "minecraft:custom_data": {
+        "id": "electric_hoe"
+      },
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:efficiency": 3
+      }
+    },
+    "count": 1
+  },
+  "show_notification": false
+}

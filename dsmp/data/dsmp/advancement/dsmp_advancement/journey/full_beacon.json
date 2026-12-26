@@ -1,0 +1,36 @@
+{
+    "parent": "dsmp:dsmp_advancement/getting_started",
+    "display": {
+        "icon": {
+            "id": "minecraft:beacon"
+        },
+        "title": "Beacon of Hope",
+        "description": [
+            "Make a level 4 beacon.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+        ],
+
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "full_beacon": {
+            "trigger": "minecraft:construct_beacon",
+            "conditions": {
+                "level": {
+                "min": 4
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function": "dsmp:give/legendary_key"
+    }
+}

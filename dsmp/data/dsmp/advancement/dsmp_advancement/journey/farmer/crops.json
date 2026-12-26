@@ -1,0 +1,30 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/farmer/floral_collection",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_hoe"
+    },
+    "title": "Master Harvester",
+    "description": [
+        "Harvest 10,000 crops and leave your mark on the land.",
+        {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+    ],
+    "frame": "challenge",
+    "hidden": false
+  },
+  "criteria": {
+    "harvest_10000": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "dsmp:give/legendary_key"
+  }
+}

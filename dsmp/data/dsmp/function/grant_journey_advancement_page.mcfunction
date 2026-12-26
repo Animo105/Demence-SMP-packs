@@ -1,0 +1,1 @@
+advancement grant @s only dsmp:dsmp_advancement/journey/start

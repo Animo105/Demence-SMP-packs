@@ -1,0 +1,107 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " O ",
+    "d d",
+    "n n"
+  ],
+  "key": {
+    "O": [
+      "minecraft:command_block"
+    ],
+    "n": [
+      "minecraft:netherite_ingot"
+    ],
+    "d": [
+      "minecraft:diamond_block"
+    ]
+  },
+  "result": {
+    "id": "minecraft:netherite_boots",
+    "components": {
+        "minecraft:custom_data": {
+            "id": "swiftfoot_boots",
+            "legendary_armor":true
+        },
+        "minecraft:item_name": [
+            {"text": "S","color": "#FFAA00","italic": false,"bold": true},
+            {"text": "w","color": "#FFB60C","italic": false,"bold": true},
+            {"text": "i","color": "#FFC218","italic": false,"bold": true},
+            {"text": "f","color": "#FFCE24","italic": false,"bold": true},
+            {"text": "t","color": "#FFDB31","italic": false,"bold": true},
+            {"text": "f","color": "#FFE73D","italic": false,"bold": true},
+            {"text": "o","color": "#FFF349","italic": false,"bold": true},
+            {"text": "o","color": "#FFFF55","italic": false,"bold": true},
+            {"text": "t","color": "#FFF349","italic": false,"bold": true},
+            {"text": " ","color": "#FFE73D","italic": false,"bold": true},
+            {"text": "B","color": "#FFDB31","italic": false,"bold": true},
+            {"text": "o","color": "#FFCE24","italic": false,"bold": true},
+            {"text": "o","color": "#FFC218","italic": false,"bold": true},
+            {"text": "t","color": "#FFB60C","italic": false,"bold": true},
+            {"text": "s","color": "#FFAA00","italic": false,"bold": true}
+        ],
+        "minecraft:lore": [
+            {"text": "Legendary Boots","color": "gold","italic": true},
+            {"text": "","color": "white","italic": false},
+            {"text": "You can only equip one legendary armor piece.","color": "red","italic": true},
+            {"text":"", "color":"blue", "italic": false},
+            {"text":"+100% Speed", "color":"blue", "italic": false},
+            {"text":"1 Block Step Height", "color":"blue", "italic": false},
+            {"text":"+4 Armor", "color":"blue", "italic": false},
+            {"text":"+4 Armor Toughness", "color":"blue", "italic": false},
+            {"text":"+1.5 Knockback Resistance", "color":"blue", "italic": false}
+        ],
+        "equippable": {
+            "slot": "feet",
+            "asset_id": "dsmp:legendary_armor"
+        },
+        "item_model": "dsmp:swiftfoot_boots",
+        "minecraft:unbreakable": {},
+        "minecraft:enchantment_glint_override": true,
+        "attribute_modifiers": [
+            {
+                "type": "minecraft:movement_speed",
+                "operation": "add_multiplied_base",
+                "amount": 1,
+                "slot": "feet",
+                "id": "swiftfoot_boots_movement_speed"
+            },
+            {
+                "type": "minecraft:step_height",
+                "operation": "add_value",
+                "amount": 0.5,
+                "slot": "feet",
+                "id": "swiftfoot_boots_step_height"
+            },
+            {
+                "type": "minecraft:armor",
+                "operation": "add_value",
+                "amount": 4,
+                "slot": "feet",
+                "id": "swiftfoot_boots_armor"
+            },
+            {
+                "type": "minecraft:armor_toughness",
+                "operation": "add_value",
+                "amount": 4,
+                "slot": "feet",
+                "id": "swiftfoot_boots_armor_toughness"
+            },
+            {
+                "type": "minecraft:knockback_resistance",
+                "id": "swiftfoot_boots_knockback_resistance",
+                "amount": 0.15,
+                "operation": "add_value",
+                "slot": "feet"
+            }
+        ],
+        "tooltip_display": {
+      "hidden_components": [
+        "attribute_modifiers"
+      ]
+    }
+    },
+    "count": 1
+  }
+}

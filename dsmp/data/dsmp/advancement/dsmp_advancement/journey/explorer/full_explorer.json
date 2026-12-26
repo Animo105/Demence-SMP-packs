@@ -1,0 +1,101 @@
+{
+    "parent": "dsmp:dsmp_advancement/journey/explorer/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:nether_star",
+            "components": {
+                "item_model": "dsmp:world"
+            }
+        },
+        "title": "Walking Through History",
+        "description": [
+            "Visit an ocean monument, jungle temple, ancient_city, woodland mansion and stronghold.",
+            {
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Legendary Key",
+            "color": "white"
+            }
+        ],
+        "show_toast": true,
+        "announce_to_chat": true,
+        "frame": "goal"
+    },
+    "criteria": {
+        "find_ocean_monument": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:monument"
+                }
+                }
+            }
+            }
+        },
+        "find_jungle_temple": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:jungle_pyramid"
+                }
+                }
+            }
+            }
+        },
+        "find_ancient_city": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:ancient_city"
+                }
+                }
+            }
+            }
+        },
+        "find_stronghold": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:stronghold"
+                }
+                }
+            }
+            }
+        },
+        "find_woodland_mansion": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:mansion"
+                }
+                }
+            }
+            }
+        }
+        },
+    "rewards": {
+        "function": "dsmp:give/legendary_key"
+    }
+}

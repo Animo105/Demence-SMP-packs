@@ -1,0 +1,32 @@
+{
+    "parent": "dsmp:dsmp_advancement/legend_core",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_pickaxe",
+            "components": {
+                "item_model": "dsmp:exo_arms"
+            }
+        },
+        "title": "I Need My 5-Foot Space!",
+        "description": "Obtain EXO-Arms.",
+        "frame":"challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "legend_crafted": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "id":"exo_arms"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

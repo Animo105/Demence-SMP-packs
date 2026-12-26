@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "ingredients": [
+    [
+      "minecraft:raw_copper"
+    ]
+  ],
+  "category": "equipment",
+  "pattern": [
+    "RI",
+    "I/",
+    " /"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "/": "minecraft:lightning_rod"
+  },
+  "result": {
+    "id": "minecraft:iron_axe",
+    "components": {
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:item_name": "Electric Axe",
+      "item_model": "dsmp:electric_axe",
+      "minecraft:custom_data": {
+        "id": "electric_axe"
+      },
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:efficiency": 3
+      }
+    },
+    "count": 1
+  },
+  "show_notification": false
+}

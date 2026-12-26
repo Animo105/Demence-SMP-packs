@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_name": [
+      {"text": "B","color": "#FFAA00","italic": false,"bold": true},
+      {"text": "l","color": "#FFBF15","italic": false,"bold": true},
+      {"text": "a","color": "#FFD52B","italic": false,"bold": true},
+      {"text": "z","color": "#FFEA40","italic": false,"bold": true},
+      {"text": "e ","color": "#FFFF55","italic": false,"bold": true},
+      {"text": "R","color": "#FFEA40","italic": false,"bold": true},
+      {"text": "e","color": "#FFD52B","italic": false,"bold": true},
+      {"text": "a","color": "#FFBF15","italic": false,"bold": true},
+      {"text": "p","color": "#FFAA00","italic": false,"bold": true}
+    ],
+    "minecraft:lore": [
+      {
+        "text": "Legendary Pickaxe",
+        "color": "gold",
+        "italic": true
+      },
+      {
+        "text": "",
+        "color": "white",
+        "italic": false
+      },
+      {
+        "text": "RIGHT CLICK - Haste III for 20",
+        "color": "aqua",
+        "italic": false
+      },
+      {
+        "text": "30 seconde cooldown.",
+        "color": "gray",
+        "italic": true
+      },
+      {"text":"", "color":"blue", "italic": false},
+      {"text":"+25 Mining Efficiency", "color":"blue", "italic": false},
+      {"text":"10 Attack Damage", "color":"blue", "italic": false},
+      {"text":"1.2 Attack Speed", "color":"blue", "italic": false}
+    ],
+    "minecraft:custom_data": {
+      "id": "blaze_reap"
+    },
+    "item_model": "dsmp:blaze_reap",
+    "minecraft:unbreakable": {},
+    "minecraft:enchantment_glint_override": true,
+    "attribute_modifiers": [
+      {
+        "type": "minecraft:mining_efficiency",
+        "id": "feuillage_embrase_mining_efficiency",
+        "amount": 25,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_damage",
+        "id": "feuillage_embrase_attack_damage",
+        "amount": 9,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "attack_speed",
+        "id": "blaze_reap_attack_speed",
+        "amount": -2.8,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "consumable": {
+      "consume_seconds": 999,
+      "animation": "bow",
+      "sound": "minecraft:entity.blaze.shoot",
+      "has_consume_particles": false
+    },
+    "tooltip_display": {
+      "hidden_components": [
+        "attribute_modifiers"
+      ]
+    }
+  }
+}

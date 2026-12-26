@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "ingredients": [
+    [
+      "minecraft:raw_copper"
+    ]
+  ],
+  "category": "equipment",
+  "pattern": [
+    " I",
+    " R",
+    " /"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "/": "minecraft:lightning_rod"
+  },
+  "result": {
+    "id": "minecraft:iron_shovel",
+    "components": {
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:item_name": "Electric Shovel",
+      "item_model": "dsmp:electric_shovel",
+      "minecraft:custom_data": {
+        "id": "electric_shovel"
+      },
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:efficiency": 3
+      }
+    },
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,32 @@
+{
+    "parent": "dsmp:dsmp_advancement/legend_core",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_pickaxe",
+            "components": {
+                "item_model": "dsmp:swiftfoot_boots"
+            }
+        },
+        "title": "What Do You Mean I Don't Get Haste?",
+        "description": "Obtain Swiftfoot Boots.",
+        "frame":"challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "legend_crafted": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "id":"swiftfoot_boots"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

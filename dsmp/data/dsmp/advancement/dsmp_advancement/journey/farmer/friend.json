@@ -1,0 +1,64 @@
+{
+    "parent" : "dsmp:dsmp_advancement/journey/farmer/root",
+    "display": {
+    "icon": {
+      "id": "minecraft:golden_carrot"
+    },
+    "title": "The Friends We Made Along The Way",
+    "description": [
+        "Tame a cat, wolf and parrot.",
+        {
+            
+            "text": "\nReward: ",
+            "color": "gold"
+            },
+            {
+            "text": "1 Rare Key",
+            "color": "white"
+            }
+    ],
+    "frame": "goal",
+    "hidden": false
+  },
+  "criteria": {
+    "tame_cat": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:cat"
+          }
+        }
+      }
+    },
+    "tame_wolf": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:wolf"
+          }
+        }
+      }
+    },
+    "tame_parrot": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:parrot"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dsmp:give/rare_key"
+  }
+}

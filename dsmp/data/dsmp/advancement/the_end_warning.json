@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "find_stronghold": {
+            "trigger": "minecraft:location",
+            "conditions": {
+            "player": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                "minecraft:location": {
+                    "structures": "minecraft:stronghold"
+                }
+                }
+            }
+            }
+        }
+  },
+  "rewards": {
+    "function": "dsmp:warning_end"
+  }
+}

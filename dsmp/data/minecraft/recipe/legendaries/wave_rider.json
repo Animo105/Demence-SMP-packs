@@ -1,0 +1,110 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "weapons",
+  "pattern": [
+    "nDn",
+    " C ",
+    " D "
+  ],
+  "key": {
+    "n": [
+      "minecraft:netherite_ingot"
+    ],
+    "D": [
+      "minecraft:diamond_block"
+    ],
+    "C": [
+      "minecraft:command_block"
+    ]
+  },
+  "result": {
+    "id": "minecraft:trident",
+    "components": {
+      "minecraft:item_name": [
+        {
+          "text": "W",
+          "color": "#FFAA00",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "a",
+          "color": "#FFBF15",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "v",
+          "color": "#FFD52B",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "e",
+          "color": "#FFEA40",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "color": "#FFFF55",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "R",
+          "color": "#FFFF55",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "i",
+          "color": "#FFEA40",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "d",
+          "color": "#FFD52B",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "e",
+          "color": "#FFBF15",
+          "italic": true,
+          "bold": true
+        },
+        {
+          "text": "r",
+          "color": "#FFAA00",
+          "italic": true,
+          "bold": true
+        }
+      ],
+      "custom_data": {
+        "id": "wave_rider"
+      },
+      "unbreakable": {},
+      "minecraft:lore": [
+        {
+          "text": "Legendary Trident",
+          "color": "gold",
+          "italic": true
+        },
+        {
+          "text": "",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": "SHIFT RIGHT CLICK - dash through the air",
+          "color": "#55FFFF",
+          "italic": false
+        }
+      ]
+    },
+    "count": 1
+  }
+}
